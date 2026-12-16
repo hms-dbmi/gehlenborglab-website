@@ -69,3 +69,5 @@ In this project, we propose to build the Universal Discovery Interface (UDI) for
 4. Make design, implementation, and maintenance of biomedical data resources more efficient.
 
 The Universal Discovery Interface (UDI) will be a set of frontend and backend software components and machine learning (ML) models that can be integrated with any biomedical data resource. Once integrated, the UDI will provide support for exploration and discovery within and across biomedical data resources through natural language driven generation of interactive visualizations and dashboards.
+
+The UDI award is now part of the ARPA-H Pediatric Care eXpansion (PCX) program. See the [PCX project page](/research/projects/pcx/) for our work there.
