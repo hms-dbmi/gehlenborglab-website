@@ -22,13 +22,10 @@ publications:
 
 websites:
   - name: Universal Discovery Interface Visualization Grammar
-    description: Details on the visualization grammar.
-    url: https://hms-dbmi.github.io/udi-grammar/#/
+    description: Documentation, examples, and a live editor for the visualization grammar.
+    url: https://hms-dbmi.github.io/udi-yac/grammar/
     primary: true
- 
-    url: https://hms-dbmi.github.io/udi-grammar/#/
-    primary: true
-  - name: OSF DQVis Dataset
+  - name: DQVis Dataset
     description: Dataset of 1.08 million data-question-visualization triplets and 11.4 thousand two-step question samples.
     url: https://huggingface.co/datasets/DevLan/DQVis
   - name: Universal Discovery Interface Toolkit
@@ -39,13 +36,10 @@ websites:
     url: https://pypi.org/project/udi-grammar-py/
 
 github_repositories:
-  - name: Universal Discovery Interface Visualization Grammar
-    description: The Universal Discovery Interface (UDI) Grammar repository includes TypeScript type definitions, a frontend visualization component for rendering UDI specifications, and a website with examples and a live editor.
-    url: https://github.com/hms-dbmi/udi-grammar
+  - name: UDI and YAC
+    description: The UDI visualization grammar (TypeScript and Python), the YAC chat interface, the YAC agent, and a website with examples and a live editor.
+    url: https://github.com/hms-dbmi/udi-yac
     primary: true
-  - name: Universal Discovery Interface Grammar Python
-    description:
-    url: https://github.com/hms-dbmi/udi-grammar-py
   - name: DQVis Data Generation
     description:
     url: https://github.com/hms-dbmi/DQVis-Generation
