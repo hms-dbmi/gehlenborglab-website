@@ -5,7 +5,6 @@ slug: pcx-innovation-summit
 date: '2026-11-13'
 members:
   - nils-gehlenborg
-  - lisa-choy
   - priya-misner
   - devin-lange
   - eunice-lee
