@@ -16,6 +16,7 @@ collaborators:
   - allison-heath
   - matt-might
   - kenneth-mandl
+  - vincent-ferretti
   - jean-philippe-thibert
   - daniel-fabbri
   - christine-micheel
