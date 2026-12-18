@@ -16,7 +16,6 @@ collaborators:
   - allison-heath
   - matt-might
   - kenneth-mandl
-  - sylvia-plevritis
   - daniel-fabbri
   - christine-micheel
   - andrew-crouse
