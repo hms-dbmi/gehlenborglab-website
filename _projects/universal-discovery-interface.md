@@ -22,13 +22,10 @@ publications:
 
 websites:
   - name: Universal Discovery Interface Visualization Grammar
-    description: Details on the visualization grammar.
-    url: https://hms-dbmi.github.io/udi-grammar/#/
+    description: Documentation, examples, and a live editor for the visualization grammar.
+    url: https://hms-dbmi.github.io/udi-yac/grammar/
     primary: true
- 
-    url: https://hms-dbmi.github.io/udi-grammar/#/
-    primary: true
-  - name: OSF DQVis Dataset
+  - name: DQVis Dataset
     description: Dataset of 1.08 million data-question-visualization triplets and 11.4 thousand two-step question samples.
     url: https://huggingface.co/datasets/DevLan/DQVis
   - name: Universal Discovery Interface Toolkit
@@ -39,13 +36,10 @@ websites:
     url: https://pypi.org/project/udi-grammar-py/
 
 github_repositories:
-  - name: Universal Discovery Interface Visualization Grammar
-    description: The Universal Discovery Interface (UDI) Grammar repository includes TypeScript type definitions, a frontend visualization component for rendering UDI specifications, and a website with examples and a live editor.
-    url: https://github.com/hms-dbmi/udi-grammar
+  - name: UDI and YAC
+    description: The UDI visualization grammar (TypeScript and Python), the YAC chat interface, the YAC agent, and a website with examples and a live editor.
+    url: https://github.com/hms-dbmi/udi-yac
     primary: true
-  - name: Universal Discovery Interface Grammar Python
-    description:
-    url: https://github.com/hms-dbmi/udi-grammar-py
   - name: DQVis Data Generation
     description:
     url: https://github.com/hms-dbmi/DQVis-Generation
@@ -75,3 +69,5 @@ In this project, we propose to build the Universal Discovery Interface (UDI) for
 4. Make design, implementation, and maintenance of biomedical data resources more efficient.
 
 The Universal Discovery Interface (UDI) will be a set of frontend and backend software components and machine learning (ML) models that can be integrated with any biomedical data resource. Once integrated, the UDI will provide support for exploration and discovery within and across biomedical data resources through natural language driven generation of interactive visualizations and dashboards.
+
+The UDI award is now part of the ARPA-H Pediatric Care eXpansion (PCX) program. See the [PCX project page](/research/projects/pcx/) for our work there.
