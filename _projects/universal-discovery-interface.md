@@ -37,7 +37,7 @@ websites:
 
 github_repositories:
   - name: UDI and YAC
-    description: The UDI visualization grammar (TypeScript and Python), the YAC chat interface, the YAC agent, and a website with examples and a live editor.
+    description: The UDI visualization grammar (TypeScript and Python), the Yet-Another-Chatbot (YAC) chat interface, the YAC agent, and a website with examples and a live editor.
     url: https://github.com/hms-dbmi/udi-yac
     primary: true
   - name: DQVis Data Generation
