@@ -14,17 +14,18 @@ arpahbdf_1aysax00000x:
   funder: Advanced Research Projects Agency - Health
   number: ARPA-H AY2AX000028
   name: Accelerating Discovery with AI and Grammar-based Visual Exploration Interfaces for Biomedical Data Repositories
-  url: https://arpa-h.gov/research-and-funding/programs/arpa-h-bdf-toolbox 
+  url: https://arpa-h.gov/explore-funding/awards/3761
   summary: To build tools that will enable data consumers from a wide range of user
     audiences to describe their discovery needs using a wide range of input modalities,
     including text and speech prompts, to query biomedical data resources using knowledge-driven
     LLMs that construct discovery interfaces based on their needs, and to visualize
-    and integrate retrieved datasets as part of the discovery process.
+    and integrate retrieved datasets as part of the discovery process. In its third
+    year, the award was extended as part of the ARPA-H Pediatric Care eXpansion (PCX) program.
   start: August 2024
-  end: August 2027
-  role: Principal Investigator 
+  end: August 2028
+  role: Principal Investigator
   start_year: 2024
-  end_date: "202708"
+  end_date: "202808"
 
 uma_um1hg011536:
   funder: National Institutes of Health - Common Fund
